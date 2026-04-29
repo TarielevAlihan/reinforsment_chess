@@ -1,0 +1,5 @@
+python-chess>=1.2.0
+numpy>=1.21.0
+tensorflow>=2.10.0
+matplotlib>=3.5.0
+pygame>=2.1.0

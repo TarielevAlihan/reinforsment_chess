@@ -1,0 +1,11 @@
+{
+  "total_games": 1000,
+  "agent1_win_rate": 0.01,
+  "agent2_win_rate": 0.005,
+  "draw_rate": 0.985,
+  "avg_game_length": 29.8,
+  "agent1_wins": 10,
+  "agent2_wins": 5,
+  "draws": 985,
+  "timestamp": "2026-04-20T11:12:22.506696"
+}
